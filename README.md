@@ -1,8 +1,8 @@
 # B2B Campaign Reporting Agent
 
-> **B2B Campaign Lifecycle Toolkit**, step 8 of 9
+> **B2B Campaign Lifecycle Toolkit**, step 7 of 8
 >
-> [1. Position](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) → [2. Target](https://github.com/rachelhong-marketing/b2b-abm-account-planner) → [3. Plan](https://github.com/rachelhong-marketing/b2b-campaign-assistant) → [4. Content](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) → [5. Audit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) → [6. Set up](https://github.com/rachelhong-marketing/b2b-paid-media-planner) → [7. Test](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) → **8. Report** → [9. Prove](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool)
+> [1. Position](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) → [2. Plan](https://github.com/rachelhong-marketing/b2b-campaign-assistant) → [3. Content](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) → [4. Audit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) → [5. Set up](https://github.com/rachelhong-marketing/b2b-paid-media-planner) → [6. Test](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) → **7. Report** → [8. Prove](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool)
 
 B2B campaign data is scattered. Spend, impressions and clicks sit in each ad platform (Google Ads, LinkedIn, Meta, display). Leads, and how far they move from lead to MQL (marketing qualified lead), SAL (sales accepted lead) and SQL (sales qualified lead), sit in the CRM. Putting it together by hand is slow, and the gaps between systems are easy to miss.
 
@@ -102,23 +102,22 @@ Output: `report.md` plus `source_table.csv`, `by_channel.csv`, `by_asset.csv` an
 - Stages are cumulative: an SQL also counts as an MQL and a SAL. A stage counts if it was reached by the period end.
 - Channel comes from UTM source and medium; asset from the ad campaign name or the form. Anything not mapped shows as [UNMAPPED], so it's visible instead of dropped.
 - The headline cost per MQL uses paid channels only.
-- The report stops at SQLs. For pipeline, use step 9, the attribution tool.
+- The report stops at SQLs. For pipeline, use step 8, the attribution tool.
 
 ## The B2B Campaign Lifecycle Toolkit
 
-Nine tools, one per step of a B2B campaign, from positioning to proving pipeline. Each works on its own; together they cover the whole cycle. All sample data is made up.
+Eight tools, one per step of a B2B campaign, from positioning to proving pipeline. Each works on its own; together they cover the whole cycle. All sample data is made up.
 
 | Step | Tool | What it does |
 |---|---|---|
 | 1. Position | [B2B Product Marketing Agent](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) | Assist the product marketer: draft ideal customer profile hypotheses from deals, target accounts and sales notes, plus persona guides, positioning and messaging pillars backed by approved proof. The product marketer decides. |
-| 2. Target | [B2B ABM Account Planner](https://github.com/rachelhong-marketing/b2b-abm-account-planner) | Score accounts for fit, buying intent and engagement, sort them into 1:1, 1:few and 1:many tiers within your team's capacity, map the buying committee, and write the account plan, briefs and audience lists. |
-| 3. Plan | [B2B Campaign Assistant](https://github.com/rachelhong-marketing/b2b-campaign-assistant) | Turn the positioning into a campaign theme, write the campaign plan and core brief, then draft execution briefs, keywords, landing page and ad copy, all checked before launch. |
-| 4. Content | [B2B Content Strategy Assistant](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) | Pick content topics inside the campaign theme from audience questions, news, competitors and keyword data, outline and check each piece so search and AI answer tools can quote it, and log whether AI answers cite you. |
-| 5. Audit | [B2B GEO Audit Kit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) | Check that your pages can be found and quoted by search and AI answer tools, and audit the content strategy for coverage gaps, stale and competing pages and funnel balance. |
-| 6. Set up | [B2B Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner) | Plan channels and retargeting, then build and check tracking links before launch. |
-| 7. Test | [B2B Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) | Plan tests in waves, let the ad platform call the winner, check MQLs, and size tests when volume is small. |
-| 8. Report | **B2B Campaign Reporting Agent** (this repo) | Consolidate ad platform and CRM data into one file, check every channel and funnel stage for gaps, and draft insights. |
-| 9. Prove | [B2B Pipeline Attribution Tool](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool) | Check the CRM data can be trusted, then show sourced and influenced pipeline. |
+| 2. Plan | [B2B Campaign Assistant](https://github.com/rachelhong-marketing/b2b-campaign-assistant) | Turn the positioning into a campaign theme, write the campaign plan and core brief, then draft execution briefs, keywords, landing page and ad copy, all checked before launch. |
+| 3. Content | [B2B Content Strategy Assistant](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) | Pick content topics inside the campaign theme from audience questions, news, competitors and keyword data, outline and check each piece so search and AI answer tools can quote it, and log whether AI answers cite you. |
+| 4. Audit | [B2B GEO Audit Kit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) | Check that your pages can be found and quoted by search and AI answer tools, and audit the content strategy for coverage gaps, stale and competing pages and funnel balance. |
+| 5. Set up | [B2B Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner) | Plan channels and retargeting, then build and check tracking links before launch. |
+| 6. Test | [B2B Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) | Plan tests in waves, let the ad platform call the winner, check MQLs, and size tests when volume is small. |
+| 7. Report | **B2B Campaign Reporting Agent** (this repo) | Consolidate ad platform and CRM data into one file, check every channel and funnel stage for gaps, and draft insights. |
+| 8. Prove | [B2B Pipeline Attribution Tool](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool) | Check the CRM data can be trusted, then show sourced and influenced pipeline. |
 
 ### Which tool is for your role
 
@@ -127,10 +126,10 @@ Teams are organized by function, and the steps cut across them. Start here:
 | If you are a... | Start with |
 |---|---|
 | Product marketer | [1. Product Marketing Agent](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) |
-| Demand gen or campaign manager | [2. ABM Account Planner](https://github.com/rachelhong-marketing/b2b-abm-account-planner), [3. Campaign Assistant](https://github.com/rachelhong-marketing/b2b-campaign-assistant), [6. Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner), [7. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) |
-| Content marketer or SEO owner | [4. Content Strategy Assistant](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant), [5. GEO Audit Kit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) |
-| Paid media manager | [6. Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner), [7. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) |
-| Marketing operations or analytics | [7. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner), [8. Campaign Reporting Agent](https://github.com/rachelhong-marketing/b2b-campaign-reporting-agent), [9. Pipeline Attribution Tool](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool) |
+| Demand gen or campaign manager | [2. Campaign Assistant](https://github.com/rachelhong-marketing/b2b-campaign-assistant), [5. Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner), [6. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) |
+| Content marketer or SEO owner | [3. Content Strategy Assistant](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant), [4. GEO Audit Kit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) |
+| Paid media manager | [5. Paid Media Planner](https://github.com/rachelhong-marketing/b2b-paid-media-planner), [6. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) |
+| Marketing operations or analytics | [6. Campaign Test Planner](https://github.com/rachelhong-marketing/b2b-campaign-test-planner), [7. Campaign Reporting Agent](https://github.com/rachelhong-marketing/b2b-campaign-reporting-agent), [8. Pipeline Attribution Tool](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool) |
 
 ## About the author
 
