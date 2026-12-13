@@ -1,6 +1,6 @@
 # B2B Campaign Reporting Agent
 
-> **B2B Campaign Lifecycle Toolkit**, step 8 of 9
+> **B2B Campaign Toolkit**, step 8 of 9
 >
 > [1. Position](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) → [2. Plan](https://github.com/rachelhong-marketing/b2b-campaign-assistant) → [3. Content](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) → [4. Audit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) → [5. Set up](https://github.com/rachelhong-marketing/b2b-paid-media-planner) → [6. Test](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) → [7. Reach](https://github.com/rachelhong-marketing/b2b-outreach-nurture-agent) → **8. Report** → [9. Prove](https://github.com/rachelhong-marketing/b2b-pipeline-attribution-tool)
 
@@ -104,7 +104,7 @@ Output: `report.md` plus `source_table.csv`, `by_channel.csv`, `by_asset.csv` an
 - The headline cost per MQL uses paid channels only.
 - The report stops at SQLs. For pipeline, use step 9, the attribution tool.
 
-## The B2B Campaign Lifecycle Toolkit
+## The B2B Campaign Toolkit
 
 Nine tools, one per step of a B2B campaign, from positioning to proving pipeline. Each works on its own; together they cover the whole cycle. All sample data is made up.
 
